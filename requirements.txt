@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+livelossplot
+torch
+torchvision
+Pillow
+scikit-learn
+jupyter
